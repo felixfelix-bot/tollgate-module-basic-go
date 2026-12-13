@@ -3,7 +3,8 @@
 ![tollgate-logo](docs/TollGate_Logo-C-black.png)
 
 - Website: [tollgate.me](https://tollgate.me)
-- Release manager (firmware + package builds): [releases.tollgate.me](https://releases.tollgate.me)
+- Release manager (firmware + package builds): [releases.orangesync.tech](https://releases.orangesync.tech)
+  (canonical; [releases.tollgate.me](https://releases.tollgate.me) still serves a stale 2026-07-01 bundle)
 
 TollGate turns an OpenWRT router into a Cashu-powered payment gateway for
 internet access. Customers pay in sats (time- or data-based); the router

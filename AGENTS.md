@@ -468,8 +468,7 @@ live depending on which pipeline ran):
   which are publisher-independent) to see the full release history.
 
 **Relays**: `wss://relay.damus.io`, `wss://nos.lol`,
-`wss://nostr.mom`, `wss://relay1.orangesync.tech`,
-`wss://relay2.orangesync.tech`
+`wss://nostr.mom`, `wss://relay2.orangesync.tech`
 
 **Event kinds**:
 

@@ -67,7 +67,7 @@ esac
 [ -n "$VERSION" ] && [ -n "$CHANNEL" ] && [ -n "$RELEASE_RUN" ] && [ -n "$BUILD_ID" ] || { usage; exit 2; }
 
 PLAN=${PLAN:-packaging/ngit-release-matrix.json}
-COORDINATION_RELAYS=${COORDINATION_RELAYS:-"wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay1.orangesync.tech wss://relay2.orangesync.tech"}
+COORDINATION_RELAYS=${COORDINATION_RELAYS:-"wss://relay.damus.io wss://nos.lol wss://nostr.mom wss://relay2.orangesync.tech"}
 RELAYS=${RELAYS:-"$COORDINATION_RELAYS"}
 PACKAGE_NAME=${PACKAGE_NAME:-tollgate-wrt}
 ROOT=${WT:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}
